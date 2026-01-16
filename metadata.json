@@ -1,0 +1,8 @@
+{
+  "name": "Mech-Vision Diagnostic Engine",
+  "description": "A specialized AI troubleshooting tool for mechanical and electrical systems, analyzing video frames and machine audio to detect faults and provide safety recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
